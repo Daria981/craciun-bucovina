@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obiceiuri și tradiții de Crăciun în Bucovina</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #fafafa;
+            line-height: 1.6;
+        }
+        h1, h2 {
+            color: #2d3e50;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Obiceiuri și tradiții de Crăciun în Bucovina</h1>
+
+    <div class="section">
+        <h2>🌲 Introducere</h2>
+        <p>
+            Bucovina este o regiune renumită pentru păstrarea cu strășnicie a tradițiilor de Crăciun, legate de credință, folclor și comunitate, care stau la baza sărbătorii Nașterii Domnului.  [oai_citation:0‡Casa Baciu Bucovina](https://www.casabaciubucovina.ro/en/traditions-are-preserved/?utm_source=chatgpt.com)
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🎵 Colindatul și portul popular</h2>
+        <p>
+            În timpul sărbătorilor, grupuri de colindători merg din casă în casă vestind Nașterea lui Iisus. Copiii și tinerii se îmbracă în costume tradiționale și cântă colinde, iar gazdele îi răsplătesc cu mere, nuci, colaci sau bani.  [oai_citation:1‡Observator News](https://observatornews.ro/social/traditii-si-obiceiuri-de-craciun-in-bucovina-colindatorii-au-pornit-deja-pe-ulitele-satelor-sa-vesteasca-nasterea-domnului-555495.html?utm_source=chatgpt.com)
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🎭 Jocuri cu măști și obiceiuri</h2>
+        <ul>
+            <li>Jocul Căiuților – un dans ritual cu măști elaborate.</li>
+            <li>Jocul Ursului și al Caprei – spectacole tradiționale care simbolizează purificarea și fertilitatea comunității.  [oai_citation:2‡Radio România Internațional](https://www.rri.ro/en/features-and-reports/inside-romania/traditional-celebrations-and-their-history-id136033.html?utm_source=chatgpt.com)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🍞 Masa de Ajun</h2>
+        <p>
+            În Ajunul Crăciunului, gospodinele pregătesc o masă tradițională constând din mai multe feluri de post, cum ar fi borș de bureți sau colaci rotunzi asemănători Soarelui și Lunii. Multe sate păstrează superstiția de a arunca sub masă fân sau un fir roșu pentru a aduce noroc.  [oai_citation:3‡DC News](https://www.dcnews.ro/traditii-si-obiceiuri-de-craciun-in-bucovina-ce-trebuie-sa-faca-femeile-nemaritate_628990.html?utm_source=chatgpt.com)
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>🏡 Superstiții și obiceiuri casnice</h2>
+        <ul>
+            <li>Femeile ascund fusele de tors sau pun o piatră în cuptor pentru a ține spiritele rele la distanță.  [oai_citation:4‡Stiri Din Bucovina](https://stiridinbucovina.ro/traditii-si-obiceiuri-de-craciun-in-bucovina/?utm_source=chatgpt.com)</li>
+            <li>Se spune că nu este bine să ai lucruri împrumutate pe durata sărbătorilor.  [oai_citation:5‡Stiri Din Bucovina](https://stiridinbucovina.ro/traditii-si-obiceiuri-de-craciun-in-bucovina/?utm_source=chatgpt.com)</li>
+            <li>În trecut, femeile ieșeau în grădină cu mâinile pline de aluat și atingeau pomii pentru a aduce rod bogat anul următor.  [oai_citation:6‡Stiri Din Bucovina](https://stiridinbucovina.ro/traditii-si-obiceiuri-de-craciun-in-bucovina/?utm_source=chatgpt.com)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🎄 Tradiții moderne și comunitare</h2>
+        <p>
+            În orașele și satele Bucovinei se organizează evenimente precum „Crăciun în Bucovina”, unde sunt prezente interpretări ale colindelor, parade cu costume populare, muzică și meșteșuguri locale.  [oai_citation:7‡Explore Bucovina](https://explorebucovina.com/christmas-bucovina/?utm_source=chatgpt.com)
+        </p>
+    </div>
+
+    <footer>
+        <p>Informații bazate pe diverse surse despre tradițiile autentice bucovinene. Pagina creată pentru a prezenta obiceiuri locale și bogăția culturală a Crăciunului în Bucovina.</p>
+    </footer>
+
+</body>
+</html>
